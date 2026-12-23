@@ -60,7 +60,8 @@ jobs:
 
   e2e:
     name: End-to-end (Playwright ${{ matrix.shard }}/4)
-    runs-on: ubuntu-latest
+    # Playwright 1.60 does not support the Ubuntu 26.04 image behind ubuntu-latest.
+    runs-on: ubuntu-24.04
     needs: [php, frontend]
     strategy:
       fail-fast: false
