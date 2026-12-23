@@ -88,7 +88,7 @@
           sonnet &mdash; they just haven&rsquo;t been <strong>claimed</strong>.
         </p>
 
-        <div class="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-xl p-6 my-8">
+        <div class="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 in-data-[mode=dark]:from-amber-950 in-data-[mode=dark]:to-orange-950 in-data-[mode=dark]:border-amber-800 rounded-xl p-6 my-8">
           <div class="flex items-start gap-4">
             <span class="text-3xl shrink-0 mt-1">💡</span>
             <div>
@@ -116,7 +116,7 @@
           accelerates the process by surfacing the words that <em>could</em> exist.
         </p>
 
-        <blockquote class="border-l-4 border-emerald-300 bg-emerald-50 rounded-r-lg py-3 px-5 my-8 not-italic">
+        <blockquote class="border-l-4 border-emerald-300 bg-emerald-50 in-data-[mode=dark]:bg-emerald-950 rounded-r-lg py-3 px-5 my-8 not-italic">
           <p class="text-gray-700 text-lg mb-2">
             &ldquo;The limits of my language mean the limits of my world.&rdquo;
           </p>
